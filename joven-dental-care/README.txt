@@ -1,5 +1,14 @@
-Joven Dental Care website
-1. Unzip, then open the joven-dental-care folder in VS Code (File > Open Folder).
-2. Double-click index.html to view it, or use the Live Server extension.
-Text: index.html. Colours and layout: styles.css (colours are at the top). Form: script.js. Photos: images/.
-Before launch: replace sample figures, testimonial and address; license the hero photo; connect the contact form.
+## Joven Dental Care website
+A modern ,responsive dental clinic website designed to showcase dental services, provide information about the clinic and help patients connect with dental professionals
+
+## Features
+Clean and modern interfaces
+Responsive design for mobile, tablet and desktop.
+Dental Services Showcase.
+About Section introducing the clinic.
+Contact Section for Patient enquries
+User Friendly Navigation
+
+Developer
+Designed and developed by Babajide Aina
+
